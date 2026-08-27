@@ -1,0 +1,5 @@
+Employee ID:23
+Employee Name: Manoj
+Department: CSE
+Designation:Asst Professor
+Salary: 50000
