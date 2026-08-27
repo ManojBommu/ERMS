@@ -4,3 +4,6 @@ Department: CSE
 Designation:Asst Professor
 Salary: 50000
 Experience:10 years
+Age:22
+place:Jalandhar
+
